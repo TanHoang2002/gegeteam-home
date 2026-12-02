@@ -2,24 +2,24 @@
    Muốn dịch một tin: chép nó sang mục news trong js/data.js rồi thêm bản dịch. */
 window.GEGE_NEWS_AUTO = [
   {
-    "id": "steam-1850460852980819",
+    "id": "steam-1851095567567391",
     "game": "aion-2",
-    "date": "2026-11-25",
-    "title": "[Event] New Attendance Event",
-    "summary": "Your Saga Takes Flight Hello Daevas! This is AION 2. ​ An Attendance event celebrating a bountiful harvest will be available. Log in every day to claim your rewards. ​ 1.",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852980819",
-    "image": "assets/news/auto/aion-2-steam-1850460852980819.webp",
+    "date": "2026-12-02",
+    "title": "[Event] Atreia's Winter Welcome",
+    "summary": "Your Saga Takes Flight Hello Daevas! This is AION 2. ​ The cold winds are blowing! As winter arrives in Atreia, we're holding an event to help you prepare for the cold season ahead!",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567567391",
+    "image": "assets/news/auto/aion-2-steam-1851095567567391.webp",
     "auto": true,
     "hero": false
   },
   {
-    "id": "steam-1850460852980816",
+    "id": "steam-1851095567566619",
     "game": "aion-2",
-    "date": "2026-11-25",
-    "title": "[Event] Bountiful Feast of Thanks",
-    "summary": "Your Saga Takes Flight Hello Daevas! This is AION 2. A Season of Bountiful Harvests! To show our appreciation, we've prepared a special Event Pass for all Daevas.",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852980816",
-    "image": "assets/news/auto/aion-2-steam-1850460852980816.webp",
+    "date": "2026-12-02",
+    "title": "[Notice] 12/2 (Wed) New Skin Info",
+    "summary": "Check out the Daeva Lookbook here:",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567566619",
+    "image": "assets/news/auto/aion-2-steam-1851095567566619.webp",
     "auto": true,
     "hero": false
   },
