@@ -35,17 +35,6 @@ window.GEGE_NEWS_AUTO = [
     "hero": false
   },
   {
-    "id": "wow-24316096",
-    "game": "wow-forever",
-    "date": "2026-11-13",
-    "title": "Watch the WoW: Forever Short Story, “Cost of Honor”",
-    "summary": "Join Demar Brant for a special fireside telling of our newest short story to learn through tales of war, sacrifice, and hard choices, that the true strength of a people lies not in victory alone, but in the courage to…",
-    "url": "https://worldofwarcraft.blizzard.com/en-us/news/24316096/watch-the-wow-forever-short-story-cost-of-honor",
-    "image": "assets/news/auto/wow-forever-wow-24316096.webp",
-    "auto": true,
-    "hero": false
-  },
-  {
     "id": "steam-1848664643347678",
     "game": "poe-1",
     "date": "2026-11-06",
