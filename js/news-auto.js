@@ -2,6 +2,17 @@
    Muốn dịch một tin: chép nó sang mục news trong js/data.js rồi thêm bản dịch. */
 window.GEGE_NEWS_AUTO = [
   {
+    "id": "wow-24320506",
+    "game": "wow-forever",
+    "date": "2026-12-03",
+    "title": "World of Warcraft: Forever Raids Go Live December 9",
+    "summary": "Barrow Deeps, Hyjal Summit, and Onyxia’s Lair unlock in World of Warcraft: Forever on December 9 at 3:00 pm PST globally.",
+    "url": "https://worldofwarcraft.blizzard.com/en-us/news/24320506/world-of-warcraft-forever-raids-go-live-december-9",
+    "image": "assets/news/auto/wow-forever-wow-24320506.webp",
+    "auto": true,
+    "hero": false
+  },
+  {
     "id": "steam-1851095567567391",
     "game": "aion-2",
     "date": "2026-12-02",
