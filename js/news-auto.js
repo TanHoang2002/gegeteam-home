@@ -2,6 +2,17 @@
    Muốn dịch một tin: chép nó sang mục news trong js/data.js rồi thêm bản dịch. */
 window.GEGE_NEWS_AUTO = [
   {
+    "id": "wow-24320506",
+    "game": "wow-forever",
+    "date": "2026-12-09",
+    "title": "World of Warcraft: Forever Raids Now Live!",
+    "summary": "Barrow Deeps, Hyjal Summit, and Onyxia’s Lair are now available. Learn where to find each level 60 raid, how many players you’ll need, and how to earn the Drakefire Amulet required to enter Onyxia’s Lair.",
+    "url": "https://worldofwarcraft.blizzard.com/en-us/news/24320506/world-of-warcraft-forever-raids-now-live",
+    "image": "assets/news/auto/wow-forever-wow-24320506.webp",
+    "auto": true,
+    "hero": false
+  },
+  {
     "id": "wow-24315648",
     "game": "wow-forever",
     "date": "2026-12-07",
@@ -9,17 +20,6 @@ window.GEGE_NEWS_AUTO = [
     "summary": "Join Wild King Blackthorne for a special reading of our latest short story. Uncover the true cost of power—and what it takes to become the Wild King.",
     "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315648/watch-the-wow-forever-short-story-the-road-to-eternity",
     "image": "assets/news/auto/wow-forever-wow-24315648.webp",
-    "auto": true,
-    "hero": false
-  },
-  {
-    "id": "wow-24320506",
-    "game": "wow-forever",
-    "date": "2026-12-03",
-    "title": "World of Warcraft: Forever Raids Go Live December 9",
-    "summary": "Barrow Deeps, Hyjal Summit, and Onyxia’s Lair unlock in World of Warcraft: Forever on December 9 at 3:00 pm PST globally.",
-    "url": "https://worldofwarcraft.blizzard.com/en-us/news/24320506/world-of-warcraft-forever-raids-go-live-december-9",
-    "image": "assets/news/auto/wow-forever-wow-24320506.webp",
     "auto": true,
     "hero": false
   },
