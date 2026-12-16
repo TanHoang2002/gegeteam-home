@@ -2,6 +2,17 @@
    Muốn dịch một tin: chép nó sang mục news trong js/data.js rồi thêm bản dịch. */
 window.GEGE_NEWS_AUTO = [
   {
+    "id": "steam-1852363463723312",
+    "game": "aion-2",
+    "date": "2026-12-16",
+    "title": "[Notice] December 16 (Wed) New Skin Products",
+    "summary": "Check out the Daeva Lookbook here:",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723312",
+    "image": "assets/news/auto/aion-2-steam-1852363463723312.webp",
+    "auto": true,
+    "hero": false
+  },
+  {
     "id": "wow-24320506",
     "game": "wow-forever",
     "date": "2026-12-09",
@@ -31,17 +42,6 @@ window.GEGE_NEWS_AUTO = [
     "summary": "Your Saga Takes Flight Hello Daevas! This is AION 2. ​ The cold winds are blowing! As winter arrives in Atreia, we're holding an event to help you prepare for the cold season ahead!",
     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567567391",
     "image": "assets/news/auto/aion-2-steam-1851095567567391.webp",
-    "auto": true,
-    "hero": false
-  },
-  {
-    "id": "steam-1851095567566619",
-    "game": "aion-2",
-    "date": "2026-12-02",
-    "title": "[Notice] 12/2 (Wed) New Skin Info",
-    "summary": "Check out the Daeva Lookbook here:",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567566619",
-    "image": "assets/news/auto/aion-2-steam-1851095567566619.webp",
     "auto": true,
     "hero": false
   },
