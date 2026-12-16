@@ -2,13 +2,24 @@
    Muốn dịch một tin: chép nó sang mục news trong js/data.js rồi thêm bản dịch. */
 window.GEGE_NEWS_AUTO = [
   {
-    "id": "steam-1852363463723312",
+    "id": "steam-1852363463723639",
     "game": "aion-2",
     "date": "2026-12-16",
-    "title": "[Notice] December 16 (Wed) New Skin Products",
-    "summary": "Check out the Daeva Lookbook here:",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723312",
-    "image": "assets/news/auto/aion-2-steam-1852363463723312.webp",
+    "title": "[Event] Holiday Advent Calendar",
+    "summary": "Happy Holidays Daevas, We want to celebrate the holidays with you! Each day, during the event period, you will receive a little gift in your in-game mail as a token of our appreciation for spending the holidays with us.",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723639",
+    "image": "assets/news/auto/aion-2-steam-1852363463723639.webp",
+    "auto": true,
+    "hero": false
+  },
+  {
+    "id": "steam-1852363463723637",
+    "game": "aion-2",
+    "date": "2026-12-16",
+    "title": "[Event] December Community Events",
+    "summary": "Happy Holidays Daevas, There are many exciting developments happening in AION 2. With the holidays in full force and the beginning of Season 2, the community team has prepared a few events to make this time of year even…",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723637",
+    "image": "assets/news/auto/aion-2-steam-1852363463723637.webp",
     "auto": true,
     "hero": false
   },
@@ -31,17 +42,6 @@ window.GEGE_NEWS_AUTO = [
     "summary": "Join Wild King Blackthorne for a special reading of our latest short story. Uncover the true cost of power—and what it takes to become the Wild King.",
     "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315648/watch-the-wow-forever-short-story-the-road-to-eternity",
     "image": "assets/news/auto/wow-forever-wow-24315648.webp",
-    "auto": true,
-    "hero": false
-  },
-  {
-    "id": "steam-1851095567567391",
-    "game": "aion-2",
-    "date": "2026-12-02",
-    "title": "[Event] Atreia's Winter Welcome",
-    "summary": "Your Saga Takes Flight Hello Daevas! This is AION 2. ​ The cold winds are blowing! As winter arrives in Atreia, we're holding an event to help you prepare for the cold season ahead!",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567567391",
-    "image": "assets/news/auto/aion-2-steam-1851095567567391.webp",
     "auto": true,
     "hero": false
   },
